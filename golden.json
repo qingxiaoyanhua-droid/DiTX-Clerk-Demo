@@ -1,0 +1,8 @@
+[
+  {"id":"current", "project":"atlas", "expected":["resolved","Zhou","M02"]},
+  {"id":"historical", "project":"atlas", "as_of":1, "expected":["resolved","Lin","M01"]},
+  {"id":"other-project", "project":"breeze", "expected":["resolved","Lin","M04"]},
+  {"id":"before-first", "project":"atlas", "as_of":0, "expected":["missing",null,null]},
+  {"id":"unseen-project", "project":"delta", "expected":["missing",null,null]},
+  {"id":"conflicting", "project":"atlas", "as_of":2, "extra":{"project":"atlas","meeting":"M05","revision":2,"owner":"Chen"}, "expected":["conflict",null,null]}
+]
